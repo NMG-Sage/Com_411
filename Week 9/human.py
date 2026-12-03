@@ -1,4 +1,4 @@
-class Human:
+class Human():
     # class (constant) attribute
     MAX_ENERGY = 100
 
